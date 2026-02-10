@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>For the Love of My Life</title>
+  <link rel="icon" type="image/x-icon" href="/assets/me.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base-styles.css" />
+  <link rel="stylesheet" href="css/password-screen-styles.css" />
+  <link rel="stylesheet" href="css/loading-screen-styles.css" />
+  <link rel="stylesheet" href="css/letter-read-screen-styles.css" />
+</head>
+<body>
+    <div id="password-screen">
+      <div class="password-screen-title">
+        <img src="/assets/heart-icon.png"/>
+        <h1>For Abigail, the love of my life</h1>
+      </div>
+      <div class="password-input-container">
+        <div class="password-input-box">
+          <input type="password" id="password-input" placeholder="Enter password" />
+          <div class="password-input-submit-container">
+            <button id="password-submit">Submit Password</button>
+          </div>
+        </div>
+      </div>
+      <div class="password-screen-footer"></div>
+    </div>
+    <div class="hidden" id="loading-screen">
+      <img class="loading-screen-loading-icon" src="/assets/loading-spinner.png"/>
+      <h2>Loading...</h2>
+    </div>
+    <div class="hidden" id="letter-read-screen">
+      <div id="letter-message" class="letter-message hidden">
+        <h1>Your next letter is locked. It will be delivered in x days.</h1>
+      </div>
+      <div id="letter-card">
+        <p id="letter-text"></p>
+      </div>
+      <div id="letter-lid" class="letter-box-lid-top"></div>
+      <div class="letter-box-left-fold"></div>
+      <div class="letter-box-right-fold"></div>
+      <div class="letter-box"></div>
+      <div id="letter-lock">
+        <img class="lock-icon" src="/assets/lock.png"/>
+      </div>
+    </div>
+    
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

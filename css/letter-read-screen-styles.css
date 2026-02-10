@@ -1,0 +1,146 @@
+#letter-read-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: 1000;
+  background-color: var(--color-four);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+#letter-card {
+  position: absolute;
+  left:1.5rem;
+  right:1.5rem;
+  height: 30%;
+  border-top-left-radius: 0.2rem;
+  border-top-right-radius: 0.2rem;
+  background-color: var(--color-one);
+  justify-content: center;
+  border-radius: 0.5rem;
+  transform: translateY(5%);;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+}
+
+#letter-card p {
+  padding: 1rem;
+}
+
+.letter-box {
+  height: 30%;
+  position: relative;
+  z-index: 1;
+  background-color: #a1737f;
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.letter-box-lid-top {
+  height: 30%;
+  position: absolute;
+  background-color: #fcebef;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    50% 100%
+  );
+  z-index: 3;
+  transform-origin: top center;
+  left: 0.5rem;
+  right: 0.5rem;
+}
+
+.letter-box-left-fold {
+  height: 30%;
+  position: absolute;
+  z-index: 4;
+  clip-path: polygon(
+    0 0,      /* top-left */
+    100% 100%, /* middle-right (point) */
+    0 100%    /* bottom-left */
+  );
+  left: 0.5rem;
+  right: 0.5rem;
+  background-color: #e4bcc5;
+}
+
+.letter-box-right-fold {
+  height: 30%;
+  position: absolute;
+  z-index: 5;
+  clip-path: polygon(
+    100% 0,      /* top-left */
+    100% 100%, /* middle-right (point) */
+    0 100%    /* bottom-left */
+  );
+  left: 0.5rem;
+  right: 0.5rem;
+  background-color: #fcdce4;
+}
+
+.letter-screen-footer {
+  flex: 3
+}
+
+.letter-message {
+  height: 100%;
+  position: absolute;
+  left: 2rem;
+  right: 2rem;
+  display: flex;
+  justify-content: center;
+  top: 18rem;
+  text-align: center;
+}
+
+#letter-lock {
+  position: absolute;
+  left: 2rem;
+  right:2rem;
+  height: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+#letter-lock img {
+  height: 10rem;
+}
+
+.slide-in-card {
+  animation: 1s slideInCard ease-out forwards;
+}
+
+.open-lid {
+  animation: 1s flipUp 0.5s ease-out forwards;
+}
+
+.removeLock {
+  animation: 0.5s disappear 0.5s forwards;
+}
+
+@keyframes slideInCard {
+  to {
+    transform: translateY(-170%);
+    box-shadow: 0rem 2rem 2rem #79545d;
+  }
+}
+
+@keyframes flipUp {
+  to {
+    transform: rotateX(120deg);
+  } 
+}
+
+@keyframes disappear {
+  to {
+    opacity: 0;
+  } 
+}

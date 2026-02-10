@@ -1,0 +1,24 @@
+:root {
+  --color-one: #ffe5ec;
+  --color-two: #ffc2d1;
+  --color-three: #ffb3c6;
+  --color-four: #ff8fab;
+  --color-five: #fb6f92;
+}
+
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  margin: 0px;
+}
+
+input, button, select, textarea {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4, h5, p {
+  margin: 0px;
+}
+
+.hidden {
+  display: none !important;
+}
