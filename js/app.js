@@ -47,7 +47,12 @@
       password = passwordInput.value;
       hide(passwordScreen);
       show(loadingScreen)
-      const date = new Date().toISOString().slice(0, 10);
+      const date = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/New_York",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
       loadLetter(date, password);
     })
   };
@@ -137,8 +142,19 @@
   }
 
   function daysUntilNext() {
-    const start = Date.parse("2026-02-04");
-    const current = Date.parse(new Date().toISOString().slice(0, 10));
+    // Start date in Eastern Time (Feb 4, 2026 is EST = UTC-05:00)
+    const start = Date.parse("2026-02-04T00:00:00-05:00");
+
+    // Get today's date in Eastern Time
+    const now = new Date();
+    const estTodayString = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/New_York",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(now); // gives YYYY-MM-DD format
+
+    const current = Date.parse(`${estTodayString}T00:00:00-05:00`);
 
 
     const msPerDay = 86400000;
